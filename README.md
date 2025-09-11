@@ -3,3 +3,4 @@
 # BOOTSRAP AUTOMATY
 -  JO
 -  JO
+-  nifjsd
